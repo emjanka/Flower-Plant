@@ -1,0 +1,10 @@
+export default function Footer() {
+
+    return (
+        <div className="footer">
+            <p>Address: 123 Botanical Lane, Green City, 2345 Copenhagen, Denmark</p>
+            <p>Email: flowplant123@flowerplant2026.dk</p>
+            <p>Mobile: +452076765</p>
+        </div>
+    )
+}
