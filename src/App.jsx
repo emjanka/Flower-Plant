@@ -21,7 +21,7 @@ const router = createBrowserRouter([
       { path: "Update/:id", element: <Update /> },
     ]
   }
-]);
+], { basename: "/Flower-Plant" });
 
 export default function App() {
   return <RouterProvider router={router} />;
